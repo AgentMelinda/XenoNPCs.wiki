@@ -33,6 +33,7 @@ to those NPCs too.
 Then, when you want more:
 
 - [Roles, Dialogue and Quests](Roles-Dialogue-Quests)
+- [Making Quests](Making-Quests)
 - [Scripting Basics](Scripting-Basics) and the [Scripting Reference](Scripting-Reference)
 - [CustomNPCs and My NPCs](CustomNPCs-and-MyNPCs)
 - [Commands](Commands) and [Settings](Settings) (both generated from the mod itself)

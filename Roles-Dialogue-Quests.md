@@ -34,5 +34,5 @@ how it treats the others.
 
 ## Quests
 
-Quests are made in **Global > Quests** and handed out by quest NPCs or through dialogue. When a player
+Quests are made in **Global > Quests** and handed out through dialogue - step by step in [Making Quests](Making-Quests). When a player
 finishes one, a completion popup shows the reward.
